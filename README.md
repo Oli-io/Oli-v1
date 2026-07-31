@@ -1,6 +1,6 @@
 # Oli v1 Firmware
 
-This repository hosts firmware releases for the Oli v1 — a fist-grip Bluetooth tilt mouse.
+This repository hosts firmware releases for the Oli v1 — a fist-grip computer mouse.
 
 ## Updating Firmware
 
